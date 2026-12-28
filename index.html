@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DriveNote | シンプル・高速・プライバシー重視のメモアプリ</title>
-    <meta name="description" content="DriveNoteはシンプル・高速・プライバシー重視のメモアプリです。プレーンテキストで30年後も安心して読める、あなたのためのメモアプリ。">
+    <title>DriveNote | 書いて、読んで、聴けるテキストメモアプリ（Windows / Android）</title>
+    <meta name="description" content="DriveNoteはWindows / Android対応のテキストメモアプリ。メモはプレーンテキスト（.txt）の実ファイルで保存。縦書き・青空文庫・Markdown閲覧、音声読み上げ、日本語校正、貼り付けシステムを搭載。有料機能は買い切りでサブスクなし。">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="/images/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
@@ -29,6 +29,7 @@
             <a href="manual.html">取扱説明書</a>
             <a href="privacy.html">プライバシーポリシー</a>
             <a href="contact.html">お問い合わせ</a>
+            <a href="en/index.html" class="lang-switch" lang="en">EN</a>
         </nav>
     </div>
 </header>
@@ -37,41 +38,32 @@
     <section class="hero">
         <div class="container hero-grid">
             <div class="hero-text">
-                <p class="hero-tag">シンプル・高速・プライバシー重視のメモアプリ</p>
-                
+                <p class="hero-tag">Windows / Android対応・テキストメモアプリ</p>
                 <h1>DriveNote</h1>
                 <p class="hero-catch">
                     Write. Save. Keep.<br>
                     Always, and Forever.
                 </p>
-
                 <p class="hero-sub">
                     書いて、保存して、残す。<br>
                     いつも、そしていつまでも。
                 </p>
                 <p class="hero-desc">
-                    DriveNoteは30年後も安心して読める<br>
-                    シンプルで使いやすいメモアプリです。
+                    メモはプレーンテキスト（.txt）の実ファイルで、あなた自身のフォルダに保存。<br>
+                    縦書き・青空文庫・Markdownの閲覧、音声読み上げ、日本語校正まで。<br>
+                    文章を、目でも耳でも読めるメモアプリです。
                 </p>
-		<p>for win</p>
                 <div class="store-buttons">
-                    <a href="https://apps.microsoft.com/detail/9NX79L4CV94H" class="btn btn-primary" target="_blank">Microsoftストア</a>
-<!-- 
-                    <a href="#" class="btn btn-secondary">App Store（準備中）</a>
-                    <a href="#" class="btn btn-secondary">Google Play（準備中）</a>
---> 
+                    <a href="https://apps.microsoft.com/detail/9NX79L4CV94H" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Microsoftストア（Windows）</a>
+                    <!-- Google Play公開後にhrefを差し替え -->
+                    <a href="#" class="btn btn-secondary">Google Play（Android・準備中）</a>
                 </div>
-
                 <div class="privacy-note">
-                    🔒 サブスクや独自サーバーは無し。安心してお使いいただけます。
+                    🔒 独自サーバーなし、広告なし、アクセス解析なし。有料機能は買い切りで、サブスクリプションはありません。
                 </div>
             </div>
-
             <div class="hero-image">
                 <img src="images/main-Note-screenshot.png" alt="DriveNoteメイン画面" class="main-screen">
-<!--
-                <img src="images/smartphone.png" alt="" class="floating-phone">
---> 
             </div>
         </div>
     </section>
@@ -80,31 +72,82 @@
         <div class="container">
             <h2>主な特徴</h2>
             <div class="feature-grid">
-
                 <article class="feature-card">
-                    <img src="images/BlueNote.png" alt="AI">
+                    <div class="feature-icon">👂</div>
+                    <h3>聴けるメモ</h3>
+                    <p>音声読み上げ（TTS）で、長文を耳でも読めます。ハイライト追従と自動スクロール、見出し・文単位のジャンプに対応。移動中や家事の合間、自作文章の耳での見直しに。</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📖</div>
+                    <h3>読めるメモ</h3>
+                    <p>Plain / 青空文庫 / HTML / Markdownの閲覧モード。縦書き・横書き、しおり、目次、続きから読む機能で、長文でも迷いません。</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">✏️</div>
+                    <h3>日本語校正</h3>
+                    <p>括弧の対応、表記のゆれ、重複表現、助詞や「ら抜き」などを端末内でチェック。通信なしで、文章を直す手がかりを示します。</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>貼り付けシステム</h3>
+                    <p>ウェブでコピーした内容を、プレーンテキスト / HTML / Markdownの3形式で貼り付け可能。保存したページは閲覧モードでウェブページのように読めます。外部画像・CSSの自動読み込みは既定でオフです。</p>
+                </article>
+                <article class="feature-card">
+                    <img src="images/BlueNote.png" alt="付箋">
                     <h3>付箋スタイルの管理画面</h3>
-                    <p>カラフルな付箋でファイルを一覧管理。最大4階層のフォルダ構造に対応。</p>
+                    <p>カラフルな付箋でファイルを一覧管理。最大4階層のフォルダ、お気に入り、最近使ったメモ、リードオンリーフォルダ、検索に対応します。</p>
                 </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">🔒</div>
-                    <h3>セキュア</h3>
-                    <p>メモはすべてあなた自身のローカルフォルダに保存。開発元を含む第三者にデータが漏洩するリスクを根本から排除しています。</p>
-                </article>
-
-                <article class="feature-card">
-                    <img src="images/BlueFolder Memo.png" alt="メモ">
-                    <h3>明確</h3>
-                    <p>アプリがどこにデータを保存しているかを完全に可視化。設定ファイルも内容を確認できます。</p>
-                </article>
-
                 <article class="feature-card">
                     <div class="feature-icon">♾️</div>
-                    <h3>汎用性</h3>
-                    <p>保存形式はプレーンテキスト（.txt）。データを人質にとるような独自データや独自サーバーはありません。</p>
+                    <h3>実ファイルで残る</h3>
+                    <p>保存形式はプレーンテキスト（.txt）。独自形式や独自サーバーに囲い込まず、アプリを削除してもメモはフォルダに残ります。設定ファイルも中身を確認できます。</p>
                 </article>
+            </div>
+        </div>
+    </section>
 
+    <section>
+        <div class="container">
+            <div class="content-card">
+                <h2>無料機能と有料機能</h2>
+                <p>基本機能は無料で使えます。有料機能は一度購入すれば追加課金なしで使える買い切りです。Windows版とAndroid版の購入は各ストアごとに管理され、一方で購入しても他方へ自動的には反映されません。</p>
+                <!-- 価格確定後にここへ価格を記載 -->
+                <div class="custom-table-container">
+                    <table class="manual-table">
+                        <tr><th>機能</th><th>無料</th><th>有料（買い切り）</th></tr>
+                        <tr><td>メモの作成・編集・付箋管理・検索</td><td>○</td><td>○</td></tr>
+                        <tr><td>閲覧モード（縦書き・青空文庫・HTML・Markdown）</td><td>○</td><td>○</td></tr>
+                        <tr><td>音声読み上げ（TTS）</td><td>○</td><td>○</td></tr>
+                        <tr><td>日本語校正</td><td>○</td><td>○</td></tr>
+                        <tr><td>貼り付けシステム（プレーン / HTML / Markdown）</td><td>○</td><td>○</td></tr>
+                        <tr><td>Googleドライブ同期</td><td>―</td><td>○</td></tr>
+                        <tr><td>ZIPパスワード保護（AES-256）で暗号化</td><td>―（開くことは可能）</td><td>○</td></tr>
+                        <tr><td>Bluetoothヘッドセット制御（再生・停止などの操作）</td><td>―</td><td>○</td></tr>
+                    </table>
+                </div>
+                <ul>
+                    <li>Googleドライブ同期は手動同期です。同期先はあなた自身のGoogleドライブ内のDriveNote管理フォルダで、開発者のサーバーを経由しません。アクセス範囲は drive.file のみに限定されます。</li>
+                    <li>パスワード保護は汎用のAES-256 ZIP形式です。DriveNoteがなくても、一般的な解凍アプリで開けます。</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>プライバシー</h2>
+                <ul>
+                    <li>メモを開発者のサーバーへ送信・保存しません。独自サーバー自体がありません。</li>
+                    <li>アプリ内に広告・アクセス解析・クラッシュレポート収集はありません。</li>
+                    <li>編集・検索・校正・パスワード保護は端末内で完結します。</li>
+                </ul>
+                <p>詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+            </div>
+
+            <div class="content-card">
+                <h2>対応環境・言語</h2>
+                <ul>
+                    <li>Windows / Android</li>
+                    <li>12言語・15地域に対応（日本語、英語、中国語簡体字・繁体字、韓国語、スペイン語、フランス語、ドイツ語、イタリア語、ロシア語、ヒンディー語、インドネシア語、ポルトガル語）</li>
+                    <li>表示文言・ショートカット・テーマカラーは、アプリ内の専用エディタでカスタマイズできます。</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -117,12 +160,10 @@
                     <img src="images/main-screenshot.png" alt="メイン画面">
                     <figcaption>メイン画面</figcaption>
                 </figure>
-
                 <figure>
-                    <img src="images/Edit-screenshot.png" alt="フォルダ管理">
+                    <img src="images/Edit-screenshot.png" alt="編集画面">
                     <figcaption>編集画面</figcaption>
                 </figure>
-
             </div>
         </div>
     </section>
