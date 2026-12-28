@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DriveNote | Coming Soon</title>
-    <meta name="description" content="DriveNote is a text memo app for Windows and Android. English page coming soon.">
+    <title>DriveNote | A text memo app you can write, read, and listen to (Windows / Android)</title>
+    <meta name="description" content="DriveNote is a text memo app for Windows, with Android in preparation. Notes are saved as plain text (.txt) files. Vertical writing, Aozora Bunko and Markdown viewing, text-to-speech, Japanese proofreading, and a paste system are in preparation. Paid features are a one-time purchase with no subscription.">
     <link rel="stylesheet" href="../styles.css">
     <link rel="icon" href="/images/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
@@ -13,22 +13,22 @@
     <link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-    <script src="script.js" defer></script>
+    <script src="../script.js" defer></script>
 </head>
 <body>
 
 <header>
     <div class="container nav">
-        <a href="../index.html" class="logo">
+        <a href="index.html" class="logo">
             <img src="../images/Penguin Works LogoS.png" alt="Penguin Works Presents">
             <span><small>Penguin Works Presents</small></span>
         </a>
         <nav>
-            <a href="../index.html">Home (Japanese)</a>
-            <a href="../about.html">Penguin Works</a>
-            <a href="../manual.html">Manual (Japanese)</a>
-            <a href="../privacy.html">Privacy Policy (Japanese)</a>
-            <a href="../contact.html">Contact (Japanese)</a>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">Penguin Works</a>
+            <a href="manual.html">Manual</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="contact.html">Contact</a>
             <a href="../index.html" class="lang-switch" lang="ja">JA</a>
         </nav>
     </div>
@@ -38,21 +38,28 @@
     <section class="hero">
         <div class="container hero-grid">
             <div class="hero-text">
-                <p class="hero-tag">Text memo app for Windows (Android coming soon)</p>
+                <p class="hero-tag">A text memo app for Windows, with Android in preparation</p>
                 <h1>DriveNote</h1>
-                <p class="hero-catch">Write. Save. Keep.<br>Always, and Forever.</p>
+                <p class="hero-catch">
+                    Write. Save. Keep.<br>
+                    Always, and Forever.
+                </p>
+                <p class="hero-sub">
+                    Write, save, and keep.<br>
+                    Always, and forever.
+                </p>
                 <p class="hero-desc">
-                    The English page is coming soon.<br>
-                    DriveNote saves your notes as plain text (.txt) files in your own folder,
-                    Vertical writing, Aozora Bunko / HTML / Markdown viewing,
-                    text-to-speech, and Japanese proofreading are coming in the next version (in preparation).
+                    Your notes are saved as plain text (.txt) files in your own folder.<br>
+                    Vertical writing, Aozora Bunko and Markdown viewing, text-to-speech, and Japanese proofreading are in preparation for the next version, ver.2.<br>
+                    We are building a memo app that lets you read text with both your eyes and your ears.
                 </p>
                 <div class="store-buttons">
                     <a href="https://apps.microsoft.com/detail/9NX79L4CV94H" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Microsoft Store (Windows)</a>
-                    <a href="../index.html" class="btn btn-secondary">Japanese page</a>
+                    <!-- Replace href after Google Play release -->
+                    <a href="#" class="btn btn-secondary">Google Play (Android, coming soon)</a>
                 </div>
                 <div class="privacy-note">
-                    🔒 No proprietary server, no ads, no analytics. Paid features (in preparation) will be a one-time purchase, no subscription.
+                    🔒 No proprietary server, no ads, no analytics. Paid features are a one-time purchase, with no subscription.
                 </div>
             </div>
             <div class="hero-image">
@@ -60,14 +67,129 @@
             </div>
         </div>
     </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">👂</div>
+                    <h3>Notes You Can Listen To (in preparation)</h3>
+                    <p>Text-to-speech (TTS) lets you read long texts with your ears. Highlight tracking, auto-scrolling, and jumps by heading or sentence. For commuting, housework, or reviewing your own writing by ear.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📖</div>
+                    <h3>Notes You Can Read (in preparation)</h3>
+                    <p>Plain / Aozora Bunko / HTML / Markdown view modes. Vertical and horizontal writing, bookmarks, a table of contents, and resume-where-you-left-off keep long texts easy to navigate.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">✏️</div>
+                    <h3>Japanese Proofreading (in preparation)</h3>
+                    <p>Checks bracket matching, inconsistent notation, repeated expressions, particles, "ra-nuki" forms, and more, entirely on your device. No network communication, just helpful clues for revising your text.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Paste System (in preparation)</h3>
+                    <p>Paste content copied from the web in three formats: plain text, HTML, or Markdown. Saved pages can be read like web pages in view mode. Automatic loading of external images and CSS is off by default.</p>
+                </article>
+                <article class="feature-card">
+                    <img src="../images/BlueNote.png" alt="Sticky note">
+                    <h3>Sticky-Note Style Library</h3>
+                    <p>Manage files at a glance as colorful sticky notes. Supports folders up to four levels deep, plus read-only folders. Favorites and recent notes are in preparation for the next version, ver.2.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">♾️</div>
+                    <h3>Real Files That Last</h3>
+                    <p>Notes are saved as plain text (.txt). No proprietary format or proprietary server locks you in, and your notes remain in your folder even if you delete the app. You can also inspect the contents of the settings files.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="content-card">
+                <h2>Free and Paid Features (in preparation)</h2>
+                <p>The following describes what is in preparation for the next version, ver.2. The basic features are planned to be free, and the paid features are planned as a one-time purchase with no additional charges. Purchases on Windows and Android are managed separately by each store; purchasing on one platform does not automatically apply to the other.</p>
+                <!-- Add price here once decided -->
+                <div class="custom-table-container">
+                    <table class="manual-table">
+                        <tr><th>Feature</th><th>Free</th><th>Paid (one-time purchase)</th></tr>
+                        <tr><td>Creating and editing notes, sticky-note library, search</td><td>○</td><td>○</td></tr>
+                        <tr><td>View modes (vertical writing, Aozora Bunko, HTML, Markdown) (in preparation)</td><td>○</td><td>○</td></tr>
+                        <tr><td>Text-to-speech (TTS) (in preparation)</td><td>○</td><td>○</td></tr>
+                        <tr><td>Japanese proofreading (in preparation)</td><td>○</td><td>○</td></tr>
+                        <tr><td>Paste system (plain / HTML / Markdown) (in preparation)</td><td>○</td><td>○</td></tr>
+                        <tr><td>Google Drive sync (in preparation)</td><td>―</td><td>○</td></tr>
+                        <tr><td>Encrypting with ZIP password protection (AES-256) (in preparation)</td><td>― (opening is possible)</td><td>○</td></tr>
+                        <tr><td>Bluetooth headset control (play/pause and similar controls) (in preparation)</td><td>―</td><td>○</td></tr>
+                    </table>
+                </div>
+                <ul>
+                    <li>Google Drive sync is manual. The sync destination is a DriveNote-managed folder in your own Google Drive, and data never passes through the Developer's servers. Access is limited to the drive.file scope only.</li>
+                    <li>Password protection uses the standard AES-256 ZIP format. Even without DriveNote, files can be opened with common extraction apps.</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>Privacy</h2>
+                <ul>
+                    <li>Your notes are never sent to or stored on the Developer's servers. There is no proprietary server at all.</li>
+                    <li>The app contains no ads, analytics, or crash-report collection.</li>
+                    <li>Editing, search, proofreading, and password protection are all completed on your device.</li>
+                </ul>
+                <p>See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+            </div>
+
+            <div class="content-card">
+                <h2>Platforms and Languages</h2>
+                <ul>
+                    <li>Windows (available now) / Android (in preparation)</li>
+                    <li>12 languages across 15 regions (Japanese, English, Simplified and Traditional Chinese, Korean, Spanish, French, German, Italian, Russian, Hindi, Indonesian, and Portuguese)</li>
+                    <li>Dedicated editors for display text, shortcuts, and theme colors are in preparation for the next version, ver.2.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="screenshots">
+        <div class="container">
+            <h2>Screenshots</h2>
+            <div class="screenshot-grid">
+                <figure>
+                    <img src="../images/main-screenshot.png" alt="Main screen">
+                    <figcaption>Main screen</figcaption>
+                </figure>
+                <figure>
+                    <img src="../images/Edit-screenshot.png" alt="Edit screen">
+                    <figcaption>Edit screen</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="penguin-section">
+        <div class="container">
+            <div class="penguin-card">
+                <img src="../images/Penguin Works Logo.png" alt="Penguin Works">
+                <div>
+                    <h2>Penguin Works</h2>
+                    <p class="slogan">Small Ideas.<br>Useful Tools.</p>
+                    <p>We develop simple software you will want to use every day.</p>
+                </div>
+                <a href="about.html" class="btn btn-secondary">Learn more</a>
+            </div>
+        </div>
+    </section>
 </main>
+
 
 <footer>
     <div class="container footer-content">
         <p>© 2026 Penguin Works</p>
         <div>
-            <a href="../privacy.html">Privacy Policy (Japanese)</a>
-            <a href="../contact.html">Contact (Japanese)</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="contact.html">Contact</a>
         </div>
     </div>
 </footer>

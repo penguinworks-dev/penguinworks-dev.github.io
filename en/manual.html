@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual | DriveNote</title>
+    <meta name="description" content="How to use DriveNote: basic usage, customizing the appearance, and safe data migration.">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <script src="../script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <a href="index.html" class="logo">
+            <img src="../images/Penguin Works LogoS.png" alt="Penguin Works Presents">
+            <span><small>Penguin Works Presents</small></span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">Penguin Works</a>
+            <a href="manual.html" class="active">Manual</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="contact.html">Contact</a>
+            <a href="../manual.html" class="lang-switch" lang="ja">JA</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <h1>DriveNote Manual</h1>
+            <p class="lead">From basic operations to customization and safe data management. Features of the next version, ver.2, are marked "(in preparation)".</p>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="content-card toc-card">
+                <h2>Contents</h2>
+                <ul class="toc-list">
+                    <li><a href="#about">1. About DriveNote</a></li>
+                    <li><a href="#start">2. Getting Started (Initial Setup and Save Location)</a></li>
+                    <li><a href="#basic">3. Basic Usage</a></li>
+                    <li><a href="#viewer">4. View Mode (in preparation)</a></li>
+                    <li><a href="#tts">5. Text-to-Speech (in preparation)</a></li>
+                    <li><a href="#proof">6. Japanese Proofreading (in preparation)</a></li>
+                    <li><a href="#paste">7. Paste System (in preparation)</a></li>
+                    <li><a href="#pro">8. Paid Features (in preparation)</a></li>
+                    <li><a href="#custom">9. Customizing the Appearance</a></li>
+                    <li><a href="#data">10. Data Management and Safe Migration</a></li>
+                    <li><a href="#faq">11. Frequently Asked Questions</a></li>
+                </ul>
+            </div>
+            <div class="content-card" id="about">
+                <h2>1. About DriveNote</h2>
+                <p>DriveNote is a text memo app that saves your notes as plain text (.txt) files in your own folder. There is no proprietary format or proprietary server locking you in, and your notes remain in your folder even if you delete the app.</p>
+                <p>The Windows version is currently available. The Android version and the next version, ver.2, features such as viewing, text-to-speech, and proofreading are in preparation. On this page, unreleased features are marked "(in preparation)".</p>
+                <div class="highlight-box"><p>🔒 Your notes are never sent to or stored on the Developer's servers.</p></div>
+            </div>
+
+            <div class="content-card" id="start">
+                <h2>2. Getting Started (Initial Setup and Save Location)</h2>
+                <p>On first launch, the save location for your notes is automatically set to a DriveNote folder inside your PC's "Documents" folder. The text files (.txt) you create are saved there.</p>
+                <p>To change the save location, open the gear icon (Settings) on the home screen (selection screen), choose "Folder", and specify any folder you like.</p>
+                <p>A system folder named "_drivenote" is automatically created inside the save folder to manage settings files and assets.</p>
+                <h3>Android version (in preparation)</h3>
+                <p>For the Android version, we plan to let you choose a folder in shared storage (for example, Documents/DriveNote) as the save location. Saving to a shared folder rather than an app-private area means your notes remain even if you delete the app.</p>
+            </div>
+
+            <div class="content-card" id="basic">
+                <h2>3. Basic Usage</h2>
+                <h3>Managing Notes and Folders</h3>
+                <ul>
+                    <li>On the home screen (selection screen), notes are arranged as colorful "sticky notes". The grid can be changed from 1 to 4 columns.</li>
+                    <li>Folders can be created up to four levels deep.</li>
+                    <li>You can sort by date, name, color, and more.</li>
+                    <li>Set a background color from each sticky note's menu to organize visually.</li>
+                    <li>You can register read-only folders.</li>
+                    <li>Favorites and recent notes are in preparation for the next version, ver.2.</li>
+                </ul>
+                <h3>Editor</h3>
+                <ul>
+                    <li>Bookmarks let you jump to any position in a long text.</li>
+                    <li>Pressing the read-only button switches to a state where editing is disabled. In the next version, ver.2, this button becomes the view mode button (in preparation).</li>
+                    <li>The jump panel (slider) lets you move quickly through long texts.</li>
+                    <li>Character encodings (UTF-8, Shift-JIS, etc.) are detected automatically (in preparation).</li>
+                    <li>Search and replace (with regular expression support) are in preparation for the next version, ver.2.</li>
+                </ul>
+            </div>
+
+            <div class="content-card" id="viewer">
+                <h2>4. View Mode (in preparation)</h2>
+                <p>Plain / Aozora Bunko / HTML / Markdown view modes are in preparation for the next version, ver.2.</p>
+                <ul>
+                    <li>Planned support for switching between vertical and horizontal writing, and for Aozora Bunko formatting such as ruby and emphasis marks.</li>
+                    <li>Bookmarks, a table of contents, and resume-where-you-left-off keep long texts easy to navigate.</li>
+                    <li>Lines beginning with "#!#" are treated as headings and used to generate a table of contents ("#!##" and similar markers specify heading levels).</li>
+                    <li>Turning on inferred table-of-contents search automatically suggests likely table-of-contents candidates. You can switch each candidate on or off to include it in the table of contents.</li>
+                    <li>In HTML view, scripts and embedded content are removed for safe display. Automatic loading of external images and CSS is off by default and can be changed in settings.</li>
+                </ul>
+            </div>
+
+            <div class="content-card" id="tts">
+                <h2>5. Text-to-Speech (in preparation)</h2>
+                <p>Text-to-speech (TTS) using your operating system's standard speech synthesis is in preparation for the next version, ver.2.</p>
+                <ul>
+                    <li>Planned support for highlight tracking of the spoken passage and auto-scrolling.</li>
+                    <li>Jumps by heading or sentence let you move to the part you want to hear.</li>
+                    <li>Replacement rules can be set separately for display and for reading aloud.</li>
+                    <li>Bluetooth headset control (play/pause and similar controls) is in preparation as a paid feature.</li>
+                </ul>
+            </div>
+
+            <div class="content-card" id="proof">
+                <h2>6. Japanese Proofreading (in preparation)</h2>
+                <p>Japanese proofreading is in preparation for the next version, ver.2. It checks bracket matching, inconsistent notation, repeated expressions, particles, "ra-nuki" forms, and more, entirely on your device with no network communication. An ignore list for suggestions, plus bulk fix and bulk ignore, are also planned.</p>
+            </div>
+
+            <div class="content-card" id="paste">
+                <h2>7. Paste System (in preparation)</h2>
+                <p>A paste system that lets you paste content copied from the web in three formats — plain text, HTML, and Markdown — is in preparation for the next version, ver.2. Saved content can be read like a web page in view mode.</p>
+                <p>Automatic loading of external images and CSS is off by default. Only when you enable it does the app connect to external URLs contained in your notes.</p>
+            </div>
+
+            <div class="content-card" id="pro">
+                <h2>8. Paid Features (in preparation)</h2>
+                <p>The following paid features are in preparation for the next version, ver.2, as a one-time purchase. There is no subscription. Purchases on Windows and Android are managed separately by each store; purchasing on one platform does not automatically apply to the other.</p>
+                <h3>Google Drive Sync (in preparation)</h3>
+                <ul>
+                    <li>Sync is manual. When you press the sync button, your notes sync with a DriveNote-managed folder in your own Google Drive.</li>
+                    <li>Access is limited to the drive.file scope only, and folders other than the DriveNote-managed folder are not accessed.</li>
+                    <li>The sync folder is managed by DriveNote. Files placed directly in Google Drive do not become sync targets. Viewing and downloading synced files is possible.</li>
+                    <li>When a conflict occurs, both versions are kept.</li>
+                </ul>
+                <h3>ZIP Password Protection (in preparation)</h3>
+                <p>Protect notes with password-protected ZIP files in AES-256 format. Because it is a standard format, files can be opened with common extraction apps even without DriveNote. Opening protected files is possible for free.</p>
+                <h3>Bluetooth Headset Control (in preparation)</h3>
+                <p>Control text-to-speech with play/pause and similar controls on your headset. With the paid feature, you can switch the next/previous movement unit between headings and sentences.</p>
+            </div>
+
+            <div class="content-card" id="custom">
+                <h2>9. Customizing the Appearance</h2>
+                <ul>
+                    <li>Wallpaper: set any image you like as the editor background.</li>
+                    <li>Margins and text: adjust the top, bottom, left, and right margins, font size, and text color.</li>
+                    <li>Adding fonts: load your own font files (.ttf / .otf) to change the editor font.</li>
+                    <li>Theme colors, display text, and shortcuts can be customized in dedicated in-app editors (in preparation).</li>
+                </ul>
+            </div>
+
+            <div class="content-card" id="data">
+                <h2>10. Data Management and Safe Migration</h2>
+                <h3>Moving to Another Folder (Migration Feature)</h3>
+                <p>When changing the save location for your notes, specify the new location from "Folder" in Settings. In the data migration dialog, you can copy not only text files but also color settings, language settings, and image assets all at once. If settings already exist at the destination, they are protected while differences are merged.</p>
+                <h3>Backups</h3>
+                <p>Your notes are real files. Copying the whole save folder is a backup as-is.</p>
+                <h3>Emergency Reset for Trouble (EMT Tool)</h3>
+                <p>On Windows, in case the app stops launching due to incorrect settings or similar issues, an emergency system settings reset tool (.bat file) is provided in the "_drivenote/tmp/EMT/" folder. It initializes only the OS-side system settings, without deleting your notes or sticky-note color settings.</p>
+            </div>
+
+            <div class="content-card" id="faq">
+                <h2>11. Frequently Asked Questions</h2>
+                <h3>Where are my notes saved?</h3>
+                <p>In a folder you specify, as plain text (.txt) files. They are not saved on the Developer's servers.</p>
+                <h3>If I delete the app, will my notes disappear?</h3>
+                <p>The text files in your save folder remain. They can be opened as-is in other text editors.</p>
+                <h3>When will the Android version be released?</h3>
+                <p>It is in preparation. Once the release timing is decided, we will announce it on this website and on the store page.</p>
+                <h3>Are the paid features a subscription?</h3>
+                <p>No. They are planned as a one-time purchase (in preparation).</p>
+                <h3>How can I contact you?</h3>
+                <p>Please see the <a href="contact.html">Contact</a> page on this website.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+
+<footer>
+    <div class="container footer-content">
+        <p>© 2026 Penguin Works</p>
+        <div>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4f367c3c81e84e57bc35c90faaecbef5"}'></script><!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
