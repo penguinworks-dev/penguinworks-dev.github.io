@@ -29,6 +29,7 @@
             <a href="manual.html" class="active">取扱説明書</a>
             <a href="privacy.html">プライバシーポリシー</a>
             <a href="contact.html">お問い合わせ</a>
+            <a href="en/index.html" class="lang-switch" lang="en">EN</a>
         </nav>
     </div>
 </header>
@@ -37,301 +38,147 @@
     <section class="page-hero">
         <div class="container">
             <h1>DriveNote 取扱説明書</h1>
-            <p class="lead">基本操作からハッカーライクなハック設定、安全なデータ管理まで</p>
+            <p class="lead">基本操作からカスタマイズ、安全なデータ管理まで。次期ver.2の機能には（準備中）と表記しています。</p>
         </div>
     </section>
-
-    <!-- 目次セクション -->
-    <section style="padding: 20px 0;">
-        <div class="container content-card toc-card">
-            <h2>目次</h2>
-            <ul class="toc-list">
-                <li><a href="#about">1. DriveNoteについて</a></li>
-                <li><a href="#getting-started">2. はじめに（初期設定と保存先）</a></li>
-                <li><a href="#basic">3. 基本的な使い方</a></li>
-                <li><a href="#customize">4. 外観のカスタマイズ</a></li>
-                <li><a href="#advanced">5. 極限のカスタマイズ設定（上級者向け）</a></li>
-                <li><a href="#data-management">6. データの管理と安全な移行</a></li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- 本文セクション -->
-    <section style="padding: 20px 0;">
+    <section>
         <div class="container">
-
-            <!-- 1. DriveNoteについて -->
-            <div id="about" class="content-card manual-section">
+            <div class="content-card toc-card">
+                <h2>目次</h2>
+                <ul class="toc-list">
+                    <li><a href="#about">1. DriveNoteについて</a></li>
+                    <li><a href="#start">2. はじめに（初期設定と保存先）</a></li>
+                    <li><a href="#basic">3. 基本的な使い方</a></li>
+                    <li><a href="#viewer">4. 閲覧モード（準備中）</a></li>
+                    <li><a href="#tts">5. 音声読み上げ（準備中）</a></li>
+                    <li><a href="#proof">6. 日本語校正（準備中）</a></li>
+                    <li><a href="#paste">7. 貼り付けシステム（準備中）</a></li>
+                    <li><a href="#pro">8. 有料機能（準備中）</a></li>
+                    <li><a href="#custom">9. 外観のカスタマイズ</a></li>
+                    <li><a href="#data">10. データの管理と安全な移行</a></li>
+                    <li><a href="#faq">11. よくある質問</a></li>
+                </ul>
+            </div>
+            <div class="content-card" id="about">
                 <h2>1. DriveNoteについて</h2>
-                <p class="slogan">Your Notes. Your Drive.（あなたのメモは、あなたのドライブに。）</p>
-                <p>
-                    DriveNoteは、「セキュア・明確・汎用性」を設計思想の限界まで追求したテキストメモアプリです。特定のクラウドサービスやアプリ固有のデータ形式であなたの大切なメモを「囲い込む」ことは一切しません。
-                </p>
-                <p>
-                    データはすべて普遍的な「.txt（テキストファイル）」として、あなた自身のドライブに直接保存されます。数十年後でも確実に開ける安心感と、限界まで弄れるカスタマイズ性を両立した、究極の執筆空間を提供します。
-                </p>
+                <p>DriveNoteは、メモをプレーンテキスト（.txt）の実ファイルとして、あなた自身のフォルダに保存するテキストメモアプリです。独自形式や独自サーバーに囲い込まず、アプリを削除してもメモはフォルダに残ります。</p>
+                <p>現在はWindows版を公開中です。Android版と、閲覧・読み上げ・校正などの次期ver.2機能は準備中です。本ページでは、未公開の機能に（準備中）と表記しています。</p>
+                <div class="highlight-box"><p>🔒 メモが開発者のサーバーへ送信・保存されることはありません。</p></div>
             </div>
 
-            <!-- 2. はじめに -->
-            <div id="getting-started" class="content-card manual-section">
-                <h2>2. はじめに（初期設定とデータの保存先）</h2>
-                <p>
-                    初回起動時、メモの保存先は自動的にPCの<strong>「ドキュメント」フォルダ内の <span class="code-inline">DriveNote</span> フォルダ</strong>に設定されます。あなたが作成したすべてのテキストファイル（.txt）はここに保存されます。
-                </p>
-                <p>
-                    保存先を変更したい場合は、ホーム画面（選択画面）の歯車アイコン（設定）から「Folder（フォルダ）」を選択し、任意のフォルダを指定してください。
-                </p>
-                <div class="highlight-box">
-                    <p>🔒 豆知識：保存先フォルダ内には、アプリの設定ファイルやアセットを管理するための "_drivenote" というシステムフォルダが自動生成されます。</p>
-                </div>
+            <div class="content-card" id="start">
+                <h2>2. はじめに（初期設定と保存先）</h2>
+                <p>初回起動時、メモの保存先は自動的にPCの「ドキュメント」フォルダ内のDriveNoteフォルダに設定されます。作成したテキストファイル（.txt）はここに保存されます。</p>
+                <p>保存先を変更したい場合は、ホーム画面（選択画面）の歯車アイコン（設定）から「Folder（フォルダ）」を選択し、任意のフォルダを指定してください。</p>
+                <p>保存先フォルダ内には、設定ファイルやアセットを管理するための「_drivenote」というシステムフォルダが自動生成されます。</p>
+                <h3>Android版（準備中）</h3>
+                <p>Android版では、保存先として共有ストレージ内のフォルダ（例：Documents/DriveNote）を選択する形を予定しています。アプリ専用領域ではなく共有フォルダに保存することで、アプリを削除してもメモが残ります。</p>
             </div>
 
-            <!-- 3. 基本的な使い方 -->
-            <div id="basic" class="content-card manual-section">
+            <div class="content-card" id="basic">
                 <h2>3. 基本的な使い方</h2>
-                
-                <h3>■ ノートとフォルダの管理</h3>
-                <p>ホーム画面（選択画面）では、メモがカラフルな「付箋」として並びます。</p>
-                <ul class="list-styled">
-                    <li><strong>列数の変更:</strong> 設定メニューから、グリッドを1列〜4列に自由に変更できます。</li>
-                    <li><strong>並び替え:</strong> 日付（Date）、名前（Name）、色（Color）でソートが可能です。</li>
-                    <li><strong>色分け:</strong> 各付箋の「…」メニューから、パステルカラーの背景色を設定して視覚的に整理できます。</li>
+                <h3>ノートとフォルダの管理</h3>
+                <ul>
+                    <li>ホーム画面（選択画面）では、メモがカラフルな「付箋」として並びます。グリッドは1列〜4列に変更できます。</li>
+                    <li>フォルダは最大4階層まで作成できます。</li>
+                    <li>日付・名前・色などで並び替えができます。</li>
+                    <li>各付箋のメニューから背景色を設定して、視覚的に整理できます。</li>
+                    <li>リードオンリーフォルダ（読み取り専用フォルダ）を登録できます。</li>
+                    <li>お気に入り、最近使ったメモは次期ver.2で準備中です。</li>
                 </ul>
-
-                <h3>■ エディタの便利機能</h3>
-                <ul class="list-styled">
-                    <li><strong>しおり（Bookmark）機能:</strong> エディタ右上のしおりアイコンから、現在の位置をブックマークとして無制限に登録でき、長文でもいつでもその文脈へジャンプ可能です。</li>
-                    <li><strong>リードオンリー（閲覧）モード:</strong> 誤入力による上書きを防ぎたい場合は、上部の鉛筆アイコンをクリックして「閲覧モード」に切り替えることができます。</li>
-                    <li><strong>ジャンプパネル:</strong> 長文内の高速移動に便利なスライダーパネルを備えています。</li>
-                </ul>
-            </div>
-
-            <!-- 4. 外観のカスタマイズ -->
-            <div id="customize" class="content-card manual-section">
-                <h2>4. 外観のカスタマイズ</h2>
-                <p>エディタ内のメニュー（「：」アイコン）から、執筆空間を自分好みにデザインできます。</p>
-                <ul class="list-styled">
-                    <li><strong>壁紙の設定:</strong> 好きな画像をエディタの背景に設定できます。表示方法は「等倍（Actual）」と「画面に合わせる（Fit）」から選択可能です。</li>
-                    <li><strong>余白と文字の調整:</strong> 上下左右の余白（パディング）、フォントサイズ、文字色（黒/白）を調整し、最高に集中できる環境を構築できます。</li>
-                    <li><strong>フォントの追加:</strong> お手持ちのフォントファイル（.ttf / .otf）を読み込ませることで、エディタの文字フォントを自由に変更できます。</li>
+                <h3>エディタ</h3>
+                <ul>
+                    <li>しおり（ブックマーク）で、長文の任意の位置へジャンプできます。</li>
+                    <li>リードオンリーボタンを押すと、編集不可の状態に切り替えられます。次期ver.2では、このボタンが閲覧モードボタンになります（準備中）。</li>
+                    <li>ジャンプパネル（スライダー）で長文内を高速に移動できます。</li>
+                    <li>文字コード（UTF-8 / Shift-JIS等）は自動判定されます（準備中）。</li>
+                    <li>検索・置換（正規表現対応）は次期ver.2で準備中です。</li>
                 </ul>
             </div>
 
-            <!-- 5. 極限のカスタマイズ設定（上級者向け） -->
-            <div id="advanced" class="content-card manual-section">
-                <h2>5. ⚙️【上級者向け】極限のカスタマイズ設定</h2>
-                <p>
-                    DriveNoteの真骨頂はここからです。設定ファイル（.ini）を直接編集することで、アプリのUIを根本からハックすることができます。
-                </p>
-                <p>
-                    カスタマイズを行う際は、<span class="code-inline">_drivenote</span> フォルダ内に自動生成されている元の <span class="code-inline">.ini</span> ファイルをテキストエディタ等でコピー・編集し、それをアプリ内から読み込むという手順で行います。
-                </p>
-
-                <h3>■ テーマカラーの完全制御（colors.ini）</h3>
-                <p>背景、文字、ボタンなど, あらゆるUIパーツの色をHex値（例：#FFFFFF）で書き換えることができます。</p>
-                <p>
-                    <strong>【適用方法】</strong> 編集した <span class="code-inline">colors.ini</span> は、ホーム画面の設定（歯車アイコン）を開き、「Color Theme」のフォルダアイコンをクリックして読み込ませることで一括適用されます。
-                </p>
-
-                <h3>■ オリジナル言語とショートカットの作成（language.ini）</h3>
-                <p>アプリ内のすべての表示テキストやツールチップの文言、さらには<strong>キーボードショートカットキー</strong>まで、完全に自分好みの配列に変更することができます。</p>
-                <p>
-                    <strong>【適用方法】</strong> 編集した <span class="code-inline">language.ini</span> は、ホーム画面の設定（歯車アイコン）を開き、「Language」のフォルダアイコンをクリックして読み込ませることで適用されます。
-                </p>
-
-                <h3>■ カスタムアイコンの適用（icon フォルダ）</h3>
-                <p>
-                    保存先フォルダ直下に自動生成される <span class="code-inline">icon</span> フォルダ内に、特定のファイル名（PNG形式）で画像を配置するだけで、アプリ内のボタンやフォルダのアイコンをあなたの用意したオリジナル画像にすり替えることができます。
-                </p>
-
-                <div class="highlight-box">
-                    <p>⚠️ カスタムアイコン作成時の注意点</p>
-                </div>
-                <div class="warning-details">
-                    <ul>
-                        <li><strong>対応フォーマット:</strong> 透過背景を持つ <strong>PNG形式（.png）</strong>にのみ対応しています。</li>
-                        <li><strong>対応サイズ（厳守）:</strong> <strong>44 × 44 ピクセル</strong>、または <strong>48 × 48 ピクセル</strong>（縦横比1:1の正方形）
-                            <ul>
-                                <li>アプリの軽量・高速動作を維持し、予期せぬクラッシュやメモリの過剰消費を防ぐため、<strong>アイコン画像のサイズは「44×44」または「48×48」ピクセル限定</strong>となっています。</li>
-                                <li>これ以外のサイズ（長方形の画像や、高解像度の画像など）を配置した場合、アプリが正常に起動しなくなったり、表示が著しく崩れる、またはカスタム画像が無視されてデフォルトのアイコンが表示される原因になります。必ず指定の解像度にリサイズした画像を配置してください。</li>
-                            </ul>
-                        </li>
-                        <li><strong>テーマへの馴染ませ方:</strong> 画像の背景が透き通る「透過PNG（透過背景）」で作成することをお勧めします。背景を透過させておくことで、どのようなテーマ背景色にも美しく調和します。</li>
-                        <li><strong>ファイル名の命名規則:</strong> ファイル名はすべて「半角英数字」かつ「完全な小文字」で指定する必要があります。大文字が混ざっていると認識されません。</li>
-                    </ul>
-                </div>
-
-                <p>📑 <strong>カスタム対応アイコン・ファイル名一覧</strong></p>
-                <div class="custom-table-container">
-                    <table class="manual-table">
-                        <thead>
-                            <tr>
-                                <th style="width: 25%;">分類</th>
-                                <th style="width: 35%;">指定するファイル名</th>
-                                <th style="width: 40%;">対応するボタン / 機能</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>ホーム画面（選択画面）</strong></td>
-                                <td><span class="code-inline">ic_settings.png</span></td>
-                                <td>設定（歯車）ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_date.png</span></td>
-                                <td>日付・本文表示のON/OFFボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_newnote.png</span></td>
-                                <td>新規メモ（付箋）作成ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_search.png</span></td>
-                                <td>メモの絞り込み検索ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_search_close.png</span></td>
-                                <td>検索パネルを閉じるボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_sort_date.png</span></td>
-                                <td>日付順ソート中アイコン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_sort_name.png</span></td>
-                                <td>名前順ソート中アイコン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_sort_color.png</span></td>
-                                <td>色順ソート中アイコン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_folder.png</span></td>
-                                <td>フォルダ付箋用のフォルダアイコン</td>
-                            </tr>
-                            <tr>
-                                <td><strong>エディタ画面（編集画面）</strong></td>
-                                <td><span class="code-inline">ic_back.png</span></td>
-                                <td>ホームに戻る（保存して終了）ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_save.png</span></td>
-                                <td>手動保存ボタン（設定ツールバー等共通）</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_copy.png</span></td>
-                                <td>コピーボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_cut.png</span></td>
-                                <td>切り取り（カット）ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_paste.png</span></td>
-                                <td>貼り付け（ペースト）ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_undo.png</span></td>
-                                <td>元に戻す（Undo）ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_redo.png</span></td>
-                                <td>やり直し（Redo）ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_menu.png</span></td>
-                                <td>設定メニュー（：）ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_bookmark.png</span></td>
-                                <td>しおり（ブックマーク）ポップアップボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_search_next.png</span></td>
-                                <td>エディタ内「次を検索（▽）」ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_search_prev.png</span></td>
-                                <td>エディタ内「前を検索（△）」ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_replace.png</span></td>
-                                <td>エディタ内「置換（REP）」ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_jump.png</span></td>
-                                <td>ジャンプパネル（スライダー）開閉ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_jumptop.png</span></td>
-                                <td>スライダー内「最上部へ移動（TOP）」ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_jumpbottom.png</span></td>
-                                <td>スライダー内「最下部へ移動（BTM）」ボタン</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_readonly.png</span></td>
-                                <td>閲覧（リードオンリー）モード時のボタン表示</td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td><span class="code-inline">ic_edit.png</span></td>
-                                <td>編集モード時のボタン表示</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+            <div class="content-card" id="viewer">
+                <h2>4. 閲覧モード（準備中）</h2>
+                <p>次期ver.2で、Plain / 青空文庫 / HTML / Markdownの閲覧モードを準備中です。</p>
+                <ul>
+                    <li>縦書き・横書きの切り替え、青空文庫形式のルビ・傍点などの表示に対応予定です。</li>
+                    <li>しおり、目次、続きから読む機能で、長文でも迷わず読み進められます。</li>
+                    <li>行頭に「#!#」と書いた行を見出しとして扱い、目次を生成できます（「#!##」などで階層も指定できます）。</li>
+                    <li>目次推測検索をオンにすると、目次と思われる候補を自動で提示します。候補ごとに目次へ含めるかどうかをオン／オフできます。</li>
+                    <li>HTML表示ではスクリプトや埋め込みを除去して安全に表示します。外部画像・CSSの自動読み込みは既定でオフで、設定で変更できます。</li>
+                </ul>
             </div>
 
-            <!-- 6. データの管理と安全な移行 -->
-            <div id="data-management" class="content-card manual-section">
-                <h2>6. データの管理と安全な移行</h2>
-                
-                <h3>■ 別フォルダへのお引越し（マイグレーション機能）</h3>
-                <p>
-                    メモの保存先を別の場所（新しいPCのフォルダなど）に変更したい場合、設定の「Folder」から新しい場所を指定してください。
-                </p>
-                <p>
-                    その際、データ移行ダイアログが表示されます。チェックボックスを選ぶだけで、TXTファイルだけでなく、あなたがカスタマイズしたカラー設定や言語設定、画像アセットをすべて一括で安全に新フォルダへお引越し（コピー）できます。
-                </p>
-                <p>
-                    すでに移行先に別の設定が存在する場合は、既存の古い設定を完全に保護しつつ、最新のメモやサブフォルダだけを賢く差分マージする機能も搭載しています。
-                </p>
-
-                <h3>■ トラブル時の緊急リセット（EMTツール）</h3>
-                <p>（※Windows環境限定）</p>
-                <p>
-                    万が一、誤った設定などが原因でアプリが起動しなくなった場合のために、<span class="code-inline">_drivenote/tmp/EMT/</span> フォルダ内に<strong>緊急システム設定リセットツール（.batファイル）</strong>が用意されています。
-                </p>
-                <p>
-                    これを実行することで、あなたの保存したメモや付箋の色設定（_drivenote内の大切なデータ）を一切消去することなく、OS側のシステム設定情報（AppData）のみを安全に初期化し、起動を正常に復旧させることができます。
-                </p>
+            <div class="content-card" id="tts">
+                <h2>5. 音声読み上げ（準備中）</h2>
+                <p>次期ver.2で、OS標準の音声合成による読み上げ（TTS）を準備中です。</p>
+                <ul>
+                    <li>読み上げ箇所のハイライト追従と自動スクロールに対応予定です。</li>
+                    <li>見出し・文単位のジャンプで、聴きたい場所へ移動できます。</li>
+                    <li>表示用と読み上げ用で、置換ルールを分けて設定できます。</li>
+                    <li>Bluetoothヘッドセット制御（再生・停止などの操作）は有料機能として準備中です。</li>
+                </ul>
             </div>
 
+            <div class="content-card" id="proof">
+                <h2>6. 日本語校正（準備中）</h2>
+                <p>次期ver.2で、日本語校正を準備中です。括弧の対応、表記のゆれ、重複表現、助詞や「ら抜き」などを、通信なしで端末内でチェックします。指摘を無視するリストや、一括修正・一括無視にも対応予定です。</p>
+            </div>
+
+            <div class="content-card" id="paste">
+                <h2>7. 貼り付けシステム（準備中）</h2>
+                <p>次期ver.2で、ウェブでコピーした内容をプレーンテキスト / HTML / Markdownの3形式で貼り付けられる貼り付けシステムを準備中です。保存した内容は閲覧モードでウェブページのように読めます。</p>
+                <p>外部画像・CSSの自動読み込みは既定でオフです。有効にした場合のみ、メモ本文に含まれる外部URLへ取得通信が行われます。</p>
+            </div>
+
+            <div class="content-card" id="pro">
+                <h2>8. 有料機能（準備中）</h2>
+                <p>次期ver.2では、以下の有料機能を買い切りで準備中です。サブスクリプションはありません。Windows版とAndroid版の購入は各ストアごとに管理され、一方で購入しても他方へ自動的には反映されません。</p>
+                <h3>Googleドライブ同期（準備中）</h3>
+                <ul>
+                    <li>同期は手動です。同期ボタンを押したときに、あなた自身のGoogleドライブ内のDriveNote管理フォルダと同期します。</li>
+                    <li>アクセス範囲は drive.file のみに限定され、DriveNoteが管理するフォルダ以外は閲覧しません。</li>
+                    <li>同期フォルダはDriveNoteが管理しています。Googleドライブ側で直接ファイルを置いても同期対象にはなりません。同期したファイルの閲覧・ダウンロードは可能です。</li>
+                    <li>競合した場合は、両方を残す形で保持されます。</li>
+                </ul>
+                <h3>ZIPパスワード保護（準備中）</h3>
+                <p>AES-256形式のパスワード付きZIPでメモを保護できます。汎用形式のため、DriveNoteがなくても一般的な解凍アプリで開けます。保護されたファイルを開くことは無料でも可能です。</p>
+                <h3>Bluetoothヘッドセット制御（準備中）</h3>
+                <p>ヘッドセットの再生・停止などの操作で、読み上げを制御できます。有料機能では、次へ／前への移動単位を見出し単位と文章単位で切り替えられます。</p>
+            </div>
+
+            <div class="content-card" id="custom">
+                <h2>9. 外観のカスタマイズ</h2>
+                <ul>
+                    <li>壁紙の設定：好きな画像をエディタの背景に設定できます。</li>
+                    <li>余白と文字の調整：上下左右の余白、フォントサイズ、文字色を調整できます。</li>
+                    <li>フォントの追加：お手持ちのフォントファイル（.ttf / .otf）を読み込んで変更できます。</li>
+                    <li>テーマカラー、表示文言、ショートカットは、アプリ内の専用エディタでカスタマイズできます（準備中）。</li>
+                </ul>
+            </div>
+
+            <div class="content-card" id="data">
+                <h2>10. データの管理と安全な移行</h2>
+                <h3>別フォルダへのお引越し（マイグレーション機能）</h3>
+                <p>メモの保存先を変更する際は、設定の「Folder」から新しい場所を指定してください。データ移行ダイアログで、テキストファイルだけでなく、カラー設定や言語設定、画像アセットも一括でコピーできます。移行先に既存の設定がある場合は、それを保護しつつ差分をマージします。</p>
+                <h3>バックアップについて</h3>
+                <p>メモは実ファイルです。保存先フォルダごとコピーすれば、そのままバックアップになります。</p>
+                <h3>トラブル時の緊急リセット（EMTツール）</h3>
+                <p>Windows版では、誤った設定などでアプリが起動しなくなった場合に備え、「_drivenote/tmp/EMT/」フォルダ内に緊急システム設定リセットツール（.batファイル）が用意されています。メモや付箋の色設定を消去することなく、OS側のシステム設定情報のみを初期化できます。</p>
+            </div>
+
+            <div class="content-card" id="faq">
+                <h2>11. よくある質問</h2>
+                <h3>メモはどこに保存されますか？</h3>
+                <p>あなたが指定したフォルダ内に、プレーンテキスト（.txt）の実ファイルとして保存されます。開発者のサーバーには保存されません。</p>
+                <h3>アプリを削除したらメモは消えますか？</h3>
+                <p>保存先フォルダ内のテキストファイルは残ります。別のテキストエディタでもそのまま開けます。</p>
+                <h3>Android版はいつ出ますか？</h3>
+                <p>準備中です。公開時期が決まり次第、本サイトとストアページでお知らせします。</p>
+                <h3>有料機能はサブスクリプションですか？</h3>
+                <p>いいえ。買い切りを予定しています（準備中）。</p>
+                <h3>問い合わせ先は？</h3>
+                <p>本サイトの<a href="contact.html">お問い合わせ</a>ページをご覧ください。</p>
+            </div>
         </div>
     </section>
 </main>
